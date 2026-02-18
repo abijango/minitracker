@@ -1,0 +1,5 @@
+[workspace]
+members  = ["crates/api", "crates/app", "crates/db"]
+# app targets wasm32; exclude from default native builds/tests
+default-members = ["crates/api", "crates/db"]
+resolver = "2"
