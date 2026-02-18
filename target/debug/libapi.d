@@ -1,0 +1,1 @@
+/Users/naufalmir/work/personal/mini-tracker/target/debug/libapi.rlib: /Users/naufalmir/work/personal/mini-tracker/crates/api/src/lib.rs /Users/naufalmir/work/personal/mini-tracker/crates/db/src/lib.rs

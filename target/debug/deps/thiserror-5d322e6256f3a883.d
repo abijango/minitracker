@@ -1,0 +1,14 @@
+/Users/naufalmir/work/personal/mini-tracker/target/debug/deps/thiserror-5d322e6256f3a883.d: /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /Users/naufalmir/work/personal/mini-tracker/target/debug/build/thiserror-3a73cca1b1369c1f/out/private.rs
+
+/Users/naufalmir/work/personal/mini-tracker/target/debug/deps/libthiserror-5d322e6256f3a883.rlib: /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /Users/naufalmir/work/personal/mini-tracker/target/debug/build/thiserror-3a73cca1b1369c1f/out/private.rs
+
+/Users/naufalmir/work/personal/mini-tracker/target/debug/deps/libthiserror-5d322e6256f3a883.rmeta: /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /Users/naufalmir/work/personal/mini-tracker/target/debug/build/thiserror-3a73cca1b1369c1f/out/private.rs
+
+/Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs:
+/Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs:
+/Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs:
+/Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs:
+/Users/naufalmir/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs:
+/Users/naufalmir/work/personal/mini-tracker/target/debug/build/thiserror-3a73cca1b1369c1f/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/naufalmir/work/personal/mini-tracker/target/debug/build/thiserror-3a73cca1b1369c1f/out
